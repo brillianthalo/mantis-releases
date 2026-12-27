@@ -1,16 +1,16 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.6",
   "base": "0.3.1",
   "windows": {
-    "url": "https://raw.githubusercontent.com/brillianthalo/mantis-releases/main/updates/0.5.5/MANTIS-update-windows.bin",
-    "sha256": "82e65f07767dabb5311fc52e11fef7464567edf4612af12fe75b2437c130c273",
-    "signature": "rUOavRzEy2OonwysHqXTDYdNxUrDeQZB2Gbr9SQgfIIrmzwr2oGSmAkOg5ijZzpzQWizOlFnc1HGKA+KJ98sMCXSjmQ401wD8W74J5bocSiCKSr27sKjFNX8nMXvZELKzFLTJ1FyyThb7pnilQR/2z2V66YntdgHeb86WvpZkMeQYMsjxTGJnDbPRY/XAiPKTUN7qLIqbgMfm/ncLPXcRqhYwtnO2MhzJteNj1RLxIyZbbUdxiEdANaKooWNJ00MQsEBdTrH7QMozfKKY578BXgAjTfHs8aYuoqQbRyNft/Y2ck2cgOEC80xMTJLrcXmifiNByzQSXrR4KqgTUaX8Eg8OF9nqcCOj62WqzpOEDnRvernzGsQibrd4B0q3mbfmVHxgyQ/8Qx+whPjq/43FdKTS1PWfJAOdfz7+1rCAV9pVSf9wugZUuwDi4kI/J6kofwB+To2UNEWyP07i9jmfaq87Go9dShp/xsad5Pj4ePfEMu4tRGkiipf7cA2NkYH",
-    "size": 247456
+    "url": "https://raw.githubusercontent.com/brillianthalo/mantis-releases/main/updates/0.5.6/MANTIS-update-windows.bin",
+    "sha256": "fdb0c3a8d0fdad4a7927b9b72d7e568447fefd9d7c22d78185fa3283517b680e",
+    "signature": "nyH/BlqprV+ku9zzAzC9acETRK0z81cVUKVHw6f6lIx0qpjkEzBzWNeec2dy2hmb9aG4n185Ll33rKO40/kHSvLKdO1XessOCj4Nv+ZNuMeF96xc0tT2cI32oO2tU8RBC12F2zSIU0HHaEbCxIB0gVQuLPwOwZb2WDoKnP52tjDSqhpCaKsk2NvTZTX7iq6d4OINCtUeM+QeGEvh5IPnHgP9HYLUPDSI70fAqiIY/uI4GBErsDP8jxWrkf56Q/QHGHiDTHB8x8mpN0rC3gg5f3ZabhkaGvQeYaUXBtMwPQdgQRSk875MdQXJCIfepl/79OudinSgGeYXLa3u5Og5jS+46bGilC7RLKbha0m4cLQt4cs7eh5NtVaUqu8uckWW0qYXlKGic1sXRhlC7Lhm3XjvpOmnDfIDJ7CV+7U2oP+oL5AndHN2P/Gxz2cZ5W/lT/EFg6uNMJT/UbeIQ9N7WRHIqa11qCR1YJlgTP43Gpbs8wLbiqCRoYxfW3VFxpvl",
+    "size": 246304
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/brillianthalo/mantis-releases/main/updates/0.5.5/MANTIS-update-macos.bin",
-    "sha256": "0c32c9250e005f56c32767043054124beaea6c45dc60feb0c8ee7ca5a6c0256a",
-    "signature": "nufINsxFljTtFicvRcVeha1IJqN/JeBALuiYUcqlDAXmovTePKSKTBh7pzr19nGgfRX2bmd5BM+MNPYlUM7pcoesbdJJQ0dozYEjNbC4rq19Qfotinf/mR5+++CH1wu1LwZyZT4zJ2wyBJ35iNBgZy2dFbfV9c660cInRIhLfl2wq1eDQQUj90VGOMd4odqiNreKWrDIvTBnowrTFpkwkXJCJluYy/DiOMHmkIeu9Q2M8LJANp2jkCuZi9eJDppqcH03FvzOXbWt86vr5F0LGG78CWh452UwSBedXPh5dlo7xCLfjql5Y2MyW7j9gEof9O35aJ+0gcglvUPrmi7vqWFciXs6tdjtFqx6Vmq1YaF2Eyjeu7t9jTKYUIRaIlBGQQQDE3sM5/F2Hq8B1GUkYuIIKjXCfRPmKBrq2Gr3TQqfmAathA2NBf30hyfoBisa+Nj2oZl+fom0naE6SjQkT35jaj7EI4VfyDEN3Wpv5SuG5o36YH2/fvZpf4qm82c1",
-    "size": 247456
+    "url": "https://raw.githubusercontent.com/brillianthalo/mantis-releases/main/updates/0.5.6/MANTIS-update-macos.bin",
+    "sha256": "5242f07f2491ffd2a9fb8d60c38dc2d5ee8478c03a57a9aa9b54d4f55e182e02",
+    "signature": "r7dnxs9+ejvUN//B9ANaQ3kKdrJohiSfNzzRhbLOfjrJuGlnrh3n9lTdnqj7DAUKoijbKwwgYOgDgVgDDHiqXEK1UOCPCFzpLyrkgrf0UDelnCEOX2vu5eulx1ttghmvrdo/DbBcizADEJFx379Uvp9cs/7W/VDC/E5XFs10WwK8QMkfxqSX312JGQxSCU+OLhIdHkDkqzhOdFZUTqqsqD2v2hm9QuXc+6JnViRuzBINpOXIfZ5VTt7A3x4TxDwOJyg+RlO3VAWSlU4mAmniqBxQWv7B2JkLOw2QD+2O2DCsplrmyUbzWa2qbEYWnRzKR1wk1jmNIBYadIuQsFOODyNfA7xm6uI0frp8biAMa//jy5t2fxPrM2uNL+pKoxHbhhwUupQx/PxLxQb2nc535Ova6NIpMn5JeYeYZIUtrkEnsiDhmZt5gbmzlw/fQsufd9ihIPttGwNtKr/ssmrNr4ew6BcSw4LhX0HaoFFhUQ16U6eROz0Q3r/bz2xBMZ7U",
+    "size": 246304
   }
 }
